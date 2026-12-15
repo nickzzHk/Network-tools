@@ -35,4 +35,6 @@ As ferramentas presentes neste repositório foram desenvolvidas estritamente par
     ```bash
     sudo python3 port_scanner.py -H 127.0.0.1 -p 1-1000
 
+## Alguns códigos aqui precisa de placa de rede que permite injetar macs
+
 
